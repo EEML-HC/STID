@@ -130,6 +130,7 @@ If you find this work useful, please cite:
   author={Han, Chao and Wu, Dong and Cui, Benben and Shuang, Feng},
   journal={IEEE Transactions on Instrumentation and Measurement},
   year={2026}
+  note={to appear}
 }
 ```
 
